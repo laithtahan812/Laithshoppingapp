@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- صف عنصر واحد في العربة -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/ivCartImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/product_image_desc"
+        android:layout_marginEnd="12dp"
+        android:src="@drawable/ic_launcher_background" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvCartName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary" />
+
+        <TextView
+            android:id="@+id/tvCartPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2500 ₽"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <!-- صفّ الأزرار للكمية -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical">
+
+            <!-- زر الناقص: دائري بنفسجي، النص أبيض -->
+            <Button
+                android:id="@+id/btnMinus"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:minWidth="44dp"
+                android:minHeight="44dp"
+                android:background="@drawable/bg_button_circle"
+                android:text="−"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:padding="0dp"
+                android:stateListAnimator="@null" />
+
+            <TextView
+                android:id="@+id/tvCartQty"
+                android:layout_width="48dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="1"
+                android:textSize="16sp"
+                android:textColor="?android:attr/textColorPrimary" />
+
+            <!-- زر الزيادة: دائري بنفسجي، النص أبيض -->
+            <Button
+                android:id="@+id/btnPlus"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:minWidth="44dp"
+                android:minHeight="44dp"
+                android:background="@drawable/bg_button_circle"
+                android:text="+"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:padding="0dp"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

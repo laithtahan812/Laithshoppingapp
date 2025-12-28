@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Лаб5</string>
+
+    <!-- Common / Toasts -->
+    <string name="toast_empty">Заполните все поля</string>
+    <string name="profile_saved">Профиль сохранен</string>
+    <string name="register_success">Регистрация прошла успешно</string>
+    <string name="invalid_login_password">Неверный логин или пароль</string>
+    <string name="toast_image_error">Ошибка загрузки изображения</string>
+    <string name="toast_locale_error">Не удалось применить выбранный язык</string>
+
+    <!-- Navigation / fragments titles -->
+    <string name="history">История</string>
+    <string name="checkout">Оформить заказ</string>
+
+    <!-- Auth / Register -->
+    <string name="title_create_account">Создайте аккаунт</string>
+    <string name="title_create_account_short">Создать аккаунт</string>
+    <string name="hint_login">login</string>
+    <string name="hint_email">email</string>
+    <string name="hint_password">password</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="register_title">Создать аккаунт</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="link_to_auth">Перейти к авторизации</string>
+    <string name="link_to_register">Перейти к регистрации</string>
+
+    <!-- Settings fragment -->
+    <string name="profile_image_desc">Фото профиля</string>
+    <string name="edit_photo">Изменить фото</string>
+    <string name="edit_photo_desc">Нажмите, чтобы изменить фото</string>
+    <string name="save_profile">Сохранить</string>
+    <string name="theme_mode">Тема приложения</string>
+    <string name="select_language">Выберите язык</string>
+    <string name="logout">Выйти</string>
+    <string name="delete_account">Удалить аккаунт</string>
+
+    <!-- Profile placeholders -->
+    <string name="profile_placeholder_name">Имя</string>
+    <string name="profile_placeholder_phone">Телефон</string>
+    <string name="profile_placeholder">Профиль</string>
+
+    <!-- Product / cart item placeholders -->
+    <string name="product_image_desc">Изображение товара</string>
+    <string name="product_placeholder">Название товара</string>
+    <string name="price_placeholder">Цена</string>
+    <string name="qty_plus">+</string>
+    <string name="qty_minus">−</string>
+
+    <!-- Buttons / labels used in layouts -->
+    <string name="btn_view">Посмотреть</string>
+    <string name="btn_add">Добавить</string>
+    <string name="empty_cart">Корзина пуста</string>
+    <string name="checkout_button">Оформить</string>
+
+    <!-- Order / item_order -->
+    <string name="order_date_label">Дата:</string>
+    <string name="order_total_format">%1$.2f ₽</string>
+    <string name="order_refund">Возврат</string>
+    <string name="order_id_label">Номер заказа</string>
+
+    <!-- Bottom navigation labels (menu) -->
+    <string name="nav_shop">Товары</string>
+    <string name="nav_cart">Корзина</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Cart / payment strings -->
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="hint_card_number">Номер карты</string>
+    <string name="hint_expiry">MM/YY</string>
+    <string name="hint_cvv">CVV</string>
+    <string name="pay">Оплатить</string>
+    <string name="payment_successful">Платеж успешно выполнен</string>
+    <string name="cancel">Отмена</string>
+    <string name="total">Итого</string>
+
+    <!-- Language names used in spinner -->
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_confirm">Вы уверены, что хотите удалить все данные?</string>
+    <string name="delete_confirm_message">Вы уверены, что хотите удалить аккаунт? Это действие необратимо.</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <string name="payment_amount_format">Сумма: %.0f ₽</string>
+    <string name="invalid_card_number">Неверный номер карты</string>
+    <string name="invalid_expiry">Неверная дата</string>
+    <string name="invalid_cvv">Неверный CVV</string>
+    <string name="pay_processing">Обработка платежа...</string>
+
+
+</resources>

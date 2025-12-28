@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent / primary color -->
+    <color name="purple_700">#6A3EA8</color>
+
+    <!-- Neutral / gray -->
+    <color name="gray_600">#757575</color>
+    <color name="gray_300">#E0E0E0</color>
+
+    <!-- Text / surfaces -->
+    <color name="text_primary">#212121</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Accent / danger -->
+    <color name="error">#B00020</color>
+
+    <!-- optional background color for bottom nav -->
+    <color name="bottom_nav_background">#FFFFFF</color>
+</resources>

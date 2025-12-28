@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- حجم الدائرة -->
+    <size
+        android:width="44dp"
+        android:height="44dp" />
+
+    <!-- لون الخلفية (غيره إذا تريد درجة بنفسجية مختلفة) -->
+    <solid android:color="@color/purple_700" />
+
+    <!-- (اختياري) حدود خفيفة -->
+    <stroke
+        android:width="0dp"
+        android:color="@android:color/transparent" />
+</shape>
